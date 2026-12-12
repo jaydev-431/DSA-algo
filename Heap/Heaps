@@ -1,0 +1,33 @@
+Heaps :
+A Heap is a special type of binary tree used 
+mainly when we repeatedly need the 
+minimum or maximum element quickly.
+-> Heap is not implemented as a class .
+There are two common types:
+
+Min Heap → smallest element is always at the root.
+Max Heap → largest element is always at the root.
+
+
+1. Heap has TWO important properties
+
+A binary heap must satisfy:
+
+Property 1: Complete Binary Tree
+
+The tree must be complete.
+
+That means:
+
+Every level is completely filled except possibly the last.
+The last level is filled from left to right.
+
+Property 2: Heap Property
+
+For a Min Heap:
+
+parent <= children (MinHeap)
+parent >= children (MaxHeap)
+
+
+

@@ -1,0 +1,4 @@
+Tries :-
+	-> Tree like data structure , also called prefix tree , retrieval trees .
+	-> Tries can have multiple children , occupies much space .
+	-> 

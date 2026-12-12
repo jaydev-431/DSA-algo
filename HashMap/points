@@ -1,0 +1,36 @@
+
+1) The worst case for hashmap operatoins is O(n). In most of the cases TC woulbe O(1) constant.
+
+
+Types in Maps: 
+
+1) HashMap :
+		-> Insertion order is not maintained .
+		-> Allows null values .
+		-> Uses map interface.
+		-> List of buckets , when exceeds more than 8 , then internally java converts it into balanced tree impl of hashmap .
+2) LinkedHashMaps :
+		-> Uses Doubly linked list to implement. 
+    	-> It is very similar to normal hashMap with one feature , that keys are in insertion order .
+    	-> Insertion order is maintained in LHashMap , not unlike normal HashMap.
+    	-> Allows null values .
+    	-> Uses map interface.
+3) TreeMaps :
+		-> In tree map TC for put,get,delete operations are O(logn) .
+		-> TreeMaps are created using Red-Black BST Trees .
+		-> Internally in java , when we perform insertion the element becomes node of the tree.
+		-> Does not allows null values . 
+		-> Uses some interfaces like map , sorted map and navigable map .
+		
+HashSet :-
+		-> Does not allow null values ;
+		-> Hashset does not have index to the elements as an array.
+		-> Unordered .
+	Iteration in HashSet :-
+		1) Using Iterator interface 
+		2) loop.
+		
+		Linked Hash Set :-
+		-> maintains input order of input .
+		Tree Set:
+		-> allows null values and doest not store the insertion , it return in sorted order .   
